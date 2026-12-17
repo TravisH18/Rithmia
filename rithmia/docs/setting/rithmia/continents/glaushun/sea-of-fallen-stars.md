@@ -2,7 +2,7 @@
 This is where [the elemental war](../../../History/the-elemental-war.md) began. A single mysterious figure arrives to a meeting between the three candidates: Dragons, Giants, Genies, and the gods and challenged them all. They then brought dozens of meteors down destroying mountain ranges and creating the canyon that when filled is the sea of fallen stars. 
 
 ## Locations
-Kingdom of Lunadora in the west on what was previously known as Dragon Isle. The largest island in the sea was normally held by the strongest (above water) force in the sea. Has been held by dragons, pirate captains, and [four degenerates](../../../../Past%20Campaigns/Four%20Degenerates/Overview.md) notably. 
+Kingdom of Lunadora in the west on what was previously known as Dragon Isle. The largest island in the sea was normally held by the strongest (above water) force in the sea. Has been held by dragons, pirate captains, and [four degenerates](../../../../Campaigns/Four%20Degenerates/Overview.md) notably. 
 
 Vast underwater sea elf kingdom in the east is named Wavecrest. 
 

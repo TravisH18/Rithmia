@@ -4,7 +4,7 @@ sidebar_position: 1
 # Rithmia's Age of Myth
 This is the main era that will house a majority of D&D campaigns and it is where the "present" is at the moment
 Here is where data relavent to the age will be housed.
-The [four degenerates](../Past%20Campaigns/Four%20Degenerates/Overview.md), steampunk, etc. take place here.
+The [four degenerates](../Campaigns/Four%20Degenerates/Overview.md), steampunk, etc. take place here.
 
 ## Any story any genre
 This period of time spans ~3000 years and has the ability to tell just about any kind of story. A rough timeline below lays out the main theme of each time period as well as inspirations to use for your campaigns. Most importantly a **transition catalyst** that causes one period to change into the next is outlined. These are often fun pieces to center a campaign around.  
@@ -163,9 +163,9 @@ Perhaps an underlying reason is that if the world was not trapped in stasis the 
 
 706PD Ulgar conquers the Isle of Werewolves after returning from the Plane of Shadow with the stolen Book of Vile Darkness which he seeks to destroy once and for all. 
 
-785PD [Four Degenerates](../Past%20Campaigns/Four%20Degenerates/Overview.md) campaign begins 
+785PD [Four Degenerates](../Campaigns/Four%20Degenerates/Overview.md) campaign begins 
 
-790PD [Four Degenerates](../Past%20Campaigns/Four%20Degenerates/Overview.md) campaign ends with [the Scourge](../Setting/Creatures/Outsiders/Far%20Realm/scourge.md) Invasion and the defense of the world tree against the Kaiju, Primagaru, who was released when the Cult of the Unspeakable was able to use a sphere of annihiliation to destory a Pillar of Restraint. During the invasion all traces of [Scourge](../Setting/Creatures/Outsiders/Far%20Realm/scourge.md) on Rithmia are wished away by James, saving the world. Due to the might of this feat alone James is the first mortal in millennia to earn the title Sorcerer Supreme and becomes a permanent member of the Amethyst Enclave.
+790PD [Four Degenerates](../Campaigns/Four%20Degenerates/Overview.md) campaign ends with [the Scourge](../Setting/Creatures/Outsiders/Far%20Realm/scourge.md) Invasion and the defense of the world tree against the Kaiju, Primagaru, who was released when the Cult of the Unspeakable was able to use a sphere of annihiliation to destory a Pillar of Restraint. During the invasion all traces of [Scourge](../Setting/Creatures/Outsiders/Far%20Realm/scourge.md) on Rithmia are wished away by James, saving the world. Due to the might of this feat alone James is the first mortal in millennia to earn the title Sorcerer Supreme and becomes a permanent member of the Amethyst Enclave.
 
 With the defeat of his herald [The Unspeakable One](../Setting/Religion/Outer%20Deities/the-unspeakable-one.md) released the remaining 5 of the Seven [apocalyptic deities](../Setting/Religion/Outer%20Deities/apocalyptic-deities.md) upon [the material plane](../Setting/Cosmology/material-plane.md) in order to defeat the heralds and mightiest champions of the prime deities. 
 

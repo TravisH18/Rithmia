@@ -194,9 +194,9 @@ Perhaps an underlying reason is that if the world was not trapped in stasis the 
 
 706PD Ulgar conquers the Isle of Werewolves after returning from the Plane of Shadow with the stolen Book of Vile Darkness which he seeks to destroy once and for all. 
 
-785PD [Four Degenerates](../../Past%20Campaigns/Four%20Degenerates/Overview.md) campaign begins 
+785PD [Four Degenerates](../../Campaigns/Four%20Degenerates/Overview.md) campaign begins 
 
-790PD [Four Degenerates](../../Past%20Campaigns/Four%20Degenerates/Overview.md) campaign ends with [the Scourge](../Creatures/Outsiders/Far%20Realm/scourge.md) Invasion and the defense of the world tree against the Kaiju, Primagaru all traces of [Scourge](../Creatures/Outsiders/Far%20Realm/scourge.md) on Rithmia are wished away saving the world.  
+790PD [Four Degenerates](../../Campaigns/Four%20Degenerates/Overview.md) campaign ends with [the Scourge](../Creatures/Outsiders/Far%20Realm/scourge.md) Invasion and the defense of the world tree against the Kaiju, Primagaru all traces of [Scourge](../Creatures/Outsiders/Far%20Realm/scourge.md) on Rithmia are wished away saving the world.  
 
 Due to the might of this feat alone James is the first mortal in millennia to earn the title Sorcerer Supreme.  
 
