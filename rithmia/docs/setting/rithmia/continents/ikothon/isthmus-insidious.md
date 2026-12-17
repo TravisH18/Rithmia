@@ -1,0 +1,2 @@
+# Isthmus Insidious 
+A gate to hell opened and trade began. Along a narrow piece of land that formed a natural bridge between two mountains in the Rothmere Heights, looming over the inferno canyon powerful warlocks of the Archdevils of The Nine Hells a ritual was conducted to open a permanent gate between the two realms. Twin cities have emerged on either side. Trade flows in and out of both sides.

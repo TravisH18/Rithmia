@@ -1,0 +1,8 @@
+# Sorcerous Origins
+Magic is so ingrained in Rithmia that sorcerers, mortal born with an innate connection to the weave and enhanced arcane casting potential forge this connection in all kinds of ways and this is often passed down to their kin.
+
+## Guilty Blood
+Blood is the fuel of the body -- especially a magic user's. "Consuming blood" either literally or via ritual can strengthen a persons arcane aptitude. These rituals leave a dark mark on their soul. These "Blood Sorcerers" pass this soul scar to their children who manfiest strong hemolurgic magic capabilities and are deemed "Guilty Bloods". They can be strong blood hunters, blood mages, or any other related class. They can also unlock a rare form of blacksmithing known as bloodforging, where instead of water or oil being used to douse blades, their own blood is used. Weapons are then infused with great power and durability, at the cost of the smiths lifeforce.
+
+## Firewhisperers
+Fire is known to be wild chaotic and spread to cause damage to anything it touches. It can be tamed. Those who do earn permanent access to a rare and high demand skill known as firewhispering. They can manipulate fire with spoken word even causing it to not burn what it comes in to contact with. However some acts can be permanent and in such cases some fires can never be put out. Also, if a fire is lit from wood of the same magic tree known as the Ember Ash tree, a rare black ash tree, two firewhisperers can pass messages back and forth through the crackling of the burning wood, no matter their distance. 
