@@ -14,3 +14,6 @@ Complete Repository for the Rithmia Setting. Rithmia started as the background f
 | campaigns | past (and active) campaign notes |
 | ideas | unstructured notes, random thought and ideas | 
 | setting | information on the campaign setting as a whole |  
+
+## Links
+https://www.rellikson.fr/public/browsable/Pathfinder/en/ 

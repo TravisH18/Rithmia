@@ -1,7 +1,9 @@
 # Druid
 Potion is normal however Druids are required to split the potion between themselves and pouring some on the ground they have enchanted 
 
-Phylactery is a grove filled with plants animals the Druid has a connection with. At the center of this grove the Druid must enchant the land in the following ways: 
+
+## Creating a Phylactery
+The Druids Phylactery is a grove filled with plants animals the Druid has a connection with. At the center of this grove the Druid must enchant the land in the following ways: 
 
 Erect a circle of standing stones. 
 
