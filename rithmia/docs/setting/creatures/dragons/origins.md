@@ -5,6 +5,6 @@ The first dragons born from these seeds are now referred to as primeval or first
 
 Second generation dragons were the first able to shapeshift into humanoids  
 
-Third generation is when dragons gained control over a singular element all dragons now are of the third generation  
+Third generation is when dragons gained control over a singular element all dragons now are of the third generation. This adaption mostly came about when eggs were planted in harsh environments and the eggs themselves adapted and absorbed the environment around them.
 
-A draconic generation spans nearly 10000 years  
+A draconic generation spans nearly 5000 years  

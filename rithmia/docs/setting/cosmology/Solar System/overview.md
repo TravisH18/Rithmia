@@ -7,13 +7,27 @@ The planets were held solely by a singular founding deity in the following order
 1. [Vorgath](vorgath.md): The Messenger 
 2. [Torael](torael.md): [Asmodeus, The Devil](../../Religion/Greater%20Deities/asmodeus-the-devil.md) 
 3. [Kragnir](kragnir.md): Caldor 
-4. Rithmia: [Gaia](../../Religion/Greater%20Deities/gaia-the-allmother.md) 
+4. [Rithmia](../../Rithmia/calendar.md): [Gaia](../../Religion/Greater%20Deities/gaia-the-allmother.md) 
 5. [Aethon](aethon.md) : Ados 
 6. [Khthon](khthon.md): [Xinthris](../../Religion/Greater%20Deities/xinthris-the-weaver.md) 
 7. [Vordu](vordu.md) : [Janus, The Judge](../../Religion/Greater%20Deities/janus-the-judge.md) 
 8. [Elyria](elyria.md): The Frigid 
-9. [Dwarf exoplanet](exoplanet.md): [Ziesis](../../Religion/Greater%20Deities/ziesis-the-reaper.md) 
+9. [Embaucleus](embaucleus.md): [Ziesis](../../Religion/Greater%20Deities/ziesis-the-reaper.md) 
 
 Once [The Consumer](../../Religion/Outer%20Deities/yith%27zizctal-the-consumer.md) wreaked havoc on the Rithmiasphere and two gods were consumed and five were heavily wounded the gods all turned their attention to a single planet. The largest of the rocky planets at the center of the system, Rithmia. Prior to this [Gaia](../../Religion/Greater%20Deities/gaia-the-allmother.md) had introduced her twelve original beasts yet after all the gods turned their focus to this singular planet mortal life was breathed into Rithmia. 
 
 Rithmia from the time before the influence of all the gods is well preserved as the feywild. The [shadowfell](../Inner%20Planes/shadow-plane.md) was created when Gaias soul (divine heart) expelled a planes worth of sorrow. 
+
+## Planet Info Template
+| {Planet Name} | {Creator} |
+| --- | --- |
+| Titles | {replace} |
+| Type | {replace} |
+| Adjective | {replace} |
+| Diameter | {replace} |
+| Mass | {replace} |
+| Gravity | {replace} |
+| Atmosphere | {replace} |
+| Orbit | {replace} |
+| Inhabitants | {replace} |
+| Satelilites | {replace} |
